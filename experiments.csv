@@ -1,0 +1,9 @@
+date,name,hyperparameters,val_acc,seconds
+2026-12-22T06:13:56,mlp_track,epochs=30 lr=0.003 bs=128 l2=0.0001 aug=False seed=3027,0.8591,130
+2026-12-22T06:16:03,mlp_random,epochs=30 lr=0.003 bs=128 l2=0.0001 aug=False seed=3027,0.9799,126
+2026-12-22T06:54:09,numpy_cnn,epochs=15 lr=0.002 bs=64 l2=0.0001 aug=True seed=3027,0.9653,2284
+2026-12-22T07:11:32,wrn_plain,epochs=60 lr=0.1 bs=128 weighted=False seed=3027,0.9902,1010
+2026-12-22T07:28:32,wrn_weighted,epochs=60 lr=0.1 bs=128 weighted=True seed=3027,0.9928,1020
+2026-12-22T07:49:31,final_0,epochs=60 lr=0.1 bs=128 weighted=False seed=3027,nan,1254
+2026-12-22T08:10:26,final_1,epochs=60 lr=0.1 bs=128 weighted=False seed=3028,nan,1251
+2026-12-22T08:31:22,final_2,epochs=60 lr=0.1 bs=128 weighted=False seed=3029,nan,1252
